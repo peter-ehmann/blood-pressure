@@ -27,15 +27,30 @@ website:
         href: https://github.com/peter-ehmann/blood-pressure
         rel: me
 
-format:
+format:  
   html:
-    theme: zephyr
     toc: true
-    toc_depth: 3
-    toc_float: true
-    toc_smooth_scroll: true
-    toc_highlight: true
-    fig-align: center
-    
+    toc-location: left
+    toc-expand: true
+    toc-depth: 3
+    number-sections: false
+    code-fold: false
+    theme: zephyr
+    grid:
+      sidebar-width: 200px
+      body-width: 1300px
+      margin-width: 200px
+      gutter-width: 1.5rem
+    code-links:
+      - repo
+
+title-block-banner: false
+
+execute: 
+  echo: false
+  message: false
+  warning: false
+  output: asis
+
 editor: source
         

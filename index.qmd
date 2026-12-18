@@ -1,5 +1,5 @@
 ---
-title: "Influences on Blood Pressure in Univeristy Students"
+title: "Influences on Blood Pressure in University Students"
 subtitle: "Systems Physiology Lab - Fall 2019 & Spring 2020"
 author:
   - name: Peter Ehmann
@@ -18,28 +18,6 @@ date-modified: last-modified
 citation:
   doi: 10.31579/2690-8794/044
 categories: [blood pressure, cardiovascular, physiology]
-title-block-banner: false
-format:  
-  html:
-    toc: true
-    toc-location: left
-    toc-expand: true
-    toc-depth: 3
-    number-sections: false
-    code-fold: false
-    theme: zephyr
-    grid:
-      sidebar-width: 200px
-      body-width: 1300px
-      margin-width: 200px
-      gutter-width: 1.5rem
-    code-links:
-      - repo
-execute: 
-  echo: false
-  message: false
-  warning: false
-  output: asis
 ---
 
 # Abstract
