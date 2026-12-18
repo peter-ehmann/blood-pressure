@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Influences on Blood Pressure in University Students"
+
+  navbar:
+    pinned: true
+
+    left:
+      - text: Abstract
+        href: index.qmd
+      - text: Statistical Analysis
+        href: analysis/index.qmd
+      - text: Dataset
+        href: data/index.qmd
+      - text: Manuscript
+        href: manuscript/index.qmd
+    
+    right:
+      - icon: journal-medical
+        href: https://www.doi.org/10.31579/2690-8794/044
+        aria-label: PubMed Publications
+      - icon: github
+        aria-label: GitHub
+        href: https://github.com/peter-ehmann/blood-pressure
+        rel: me
+
+format:
+  html:
+    theme: zephyr
+    toc: true
+    toc_depth: 3
+    toc_float: true
+    toc_smooth_scroll: true
+    toc_highlight: true
+    fig-align: center
+    
+editor: source
+        

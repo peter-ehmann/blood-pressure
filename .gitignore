@@ -53,3 +53,8 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+_targets/
+.DS_Store
+/.quarto/
+**/*.quarto_ipynb
