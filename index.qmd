@@ -9,7 +9,7 @@ author:
   - name: Laura Bernard
   - name: Robert Dowden
   - name: Anna Ogilvie
-  - name: Wisniewski PJ
+  - name: PJ Wisniewski
   - name: Kelsey Piersol
   - name: Traci McCarthy
   - name: Gary Merrill

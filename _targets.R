@@ -17,8 +17,13 @@ tar_source()
 
 # Replace the target list below with your own:
 list(
-  tar_quarto(
-    name = quarto_report_,
-    path = "."
+  tar_target(
+    name = dataset_,
+    command = "data/BP_raw_data.csv",
+    format = "file"
+  ),
+  tar_target(
+    name = show_dataset_,
+    command = show_dataset(dataset_)
   )
 )

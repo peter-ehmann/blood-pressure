@@ -8,6 +8,16 @@ title: "Raw Data"
 library(targets)
 ```
 
-### Section Header
+::: {.text-center}
 
-This page is still under development.
+```{r}
+tar_read(show_dataset_, store = "../_targets")[[1]]
+```
+
+:::
+
+<br>
+
+```{r}
+tar_read(show_dataset_, store = "../_targets")[[2]]
+```

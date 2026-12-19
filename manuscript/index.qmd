@@ -1,13 +1,15 @@
 ---
-title: "Manuscript"
+title: Manuscript
+ms:
+  pdf: "Influences_on_Blood_Pressure_in_University_Students.pdf"
 ---
 
-```{r}
-#| label: setup
-#| include: false
-library(targets)
+```{=html}
+<p class="text-center">
+  <a class="btn btn-primary btn-lg ms-download" href="{{< meta ms.pdf >}}" target="_blank">
+    <i class="fa-solid fa-file-arrow-down"></i>&ensp;Open in new tab
+  </a>
+</p>
+
+<iframe class="pdf-embed" src="{{< meta ms.pdf >}}" style="width: 100%; height: 800px; border: 0.5px solid #ccc;"></iframe>
 ```
-
-### Section Header
-
-This page is still under development.
